@@ -6,6 +6,7 @@ This project aims to examine how the bacterium E. faecium can survive in human s
 ### **Analyses and workflow**
 
 The main steps of the analysis are presented in the flowchart below:
+
 ![image](https://user-images.githubusercontent.com/98013379/160418690-abe5d3f7-3dab-4880-bf14-7990e0503a57.png)
 
 
