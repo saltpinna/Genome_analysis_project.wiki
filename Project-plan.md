@@ -8,7 +8,7 @@ This project aims to examine how the bacterium E. faecium can survive in human s
 The main steps of the analysis are presented in the flowchart below:
 ![image](https://user-images.githubusercontent.com/98013379/160411174-ad96ab88-1e9f-4a25-8154-c72d5d801a3f.png)
 
-1. **Read quality control and genome assembly**: The long reads from the PacBio sequencing are assembled
+1. **_Read quality control and genome assembly_**: The long reads from the PacBio sequencing are assembled
 
    Software: Canu
 
@@ -16,10 +16,10 @@ The main steps of the analysis are presented in the flowchart below:
 
    Output data: Assembly
 
-   Estimated time: 
+   Estimated time: 4,5 h
 
 
-2. **Assembly quality evaluation**
+2. **_Assembly quality evaluation_**
 
    Software: Quast
 
@@ -27,10 +27,10 @@ The main steps of the analysis are presented in the flowchart below:
 
    Output data: Summary report with quality score for the genome assembly
 
-   Estimated time: 
+   Estimated time: 15 min
 
 
-3. **Structural and functional annotation**: We get information about the structure and function of different parts of the genome by annotation
+3. **_Structural and functional annotation_**: We get information about the structure and function of different parts of the genome by annotation
 
    Software: Prokka
 
@@ -38,10 +38,10 @@ The main steps of the analysis are presented in the flowchart below:
 
    Output data: Structural and functional information
 
-   Estimated time: 
+   Estimated time: 5 min
 
 
-4. **Synteny comparison**: The assembled genome is compared to a closely related reference genome to evaluate the quality of the assembly
+4. **_Synteny comparison_**: The assembled genome is compared to a closely related reference genome to evaluate the quality of the assembly
 
    Software: Nucleotide BLAST
 
@@ -49,23 +49,23 @@ The main steps of the analysis are presented in the flowchart below:
 
    Output data: Alignment score
 
-   Estimated time: 
+   Estimated time: 15 min
 
 
-5. **Differential Expression Analysis**: 
+5. **_Differential Expression Analysis_**: 
 
-   **A**: **_Mapping of RNA sequence data to the assembled genome_**
+   **A**: **Mapping of RNA sequence data to the assembled genome**
 
    Software: BWA
 
-   Input data: Assembly & RNA sequence data
+   Input data: Assembly & RNA sequence data (paired end reads)
 
    Output data: Alignment file
 
-   Estimated time: 
+   Estimated time: 30 min
 
 
-   **B**: **_Analysis of up- and down regulated proteins by measuring gene expression_**
+   **B**: **Analysis of up- and down regulated proteins by measuring gene expression**
 
    Software: Htseq
 
@@ -73,10 +73,10 @@ The main steps of the analysis are presented in the flowchart below:
 
    Output data: Information on what genes are down- and up regulated
 
-   Estimated time: 
+   Estimated time: 2-7 h
 
 
-   **C**: **_Comparison of fold change and plotting of result_**
+   **C**: **Comparison of fold change and plotting of result**
 
    Software: Deseq2
 
@@ -84,13 +84,13 @@ The main steps of the analysis are presented in the flowchart below:
 
    Output data: Plot
 
-   Estimated time: 
+   Estimated time: Variable
+
+
+### Time Frame
 
 
 
-● What type of analyses will you perform in order to answer these questions? And in
-which order? Which softwares will you use? Are there any time bottlenecks? If so,
-can you identify any analyses that will require longer times?
 ● What is the time frame for your project? Can you define some time checkpoints for
 when you should have finished certain analyses? When do you need to have finished
 running all the softwares so you can start to analyze the data?
