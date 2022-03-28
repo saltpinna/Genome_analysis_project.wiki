@@ -41,7 +41,51 @@ The main steps of the analysis are presented in the flowchart below:
    Estimated time: 
 
 
-4. 
+4. **Synteny comparison**: The assembled genome is compared to a closely related reference genome to evaluate the quality of the assembly
+
+   Software: Nucleotide BLAST
+
+   Input data: Nucleotide sequence of assembly & reference genome
+
+   Output data: Alignment score
+
+   Estimated time: 
+
+
+5. **Differential Expression Analysis**: 
+
+   **A**: Mapping of RNA sequence data to the assembled genome
+
+   Software: BWA
+
+   Input data: Assembly & RNA sequence data
+
+   Output data: Alignment file
+
+   Estimated time: 
+
+
+   **B**: Analysis of up- and down regulated proteins by measuring gene expression
+
+   Software: Htseq
+
+   Input data: Alignment file
+
+   Output data: Information on what genes are down- and up regulated
+
+   Estimated time: 
+
+
+   **C**: Comparison of fold change and plotting of result
+
+   Software: Deseq2
+
+   Input data: Information on what genes are down- and up regulated
+
+   Output data: Plot
+
+   Estimated time: 
+
 
 
 ● What type of analyses will you perform in order to answer these questions? And in
