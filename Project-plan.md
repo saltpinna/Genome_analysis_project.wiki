@@ -2,6 +2,9 @@
 
 This project aims to examine how the bacterium E. faecium can survive in human serum and what genetic factors are involved in this. Another goal is to find out more about the virulence of the bacterium and what genes are up- or down-regulated during this process. 
 
+
+***
+
 ### **Analyses and workflow**
 
 The main steps of the analysis are presented in the flowchart below:
