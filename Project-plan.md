@@ -3,14 +3,13 @@
 This project aims to examine how the bacterium E. faecium can survive in human serum and what genetic factors are involved in this. Another goal is to find out more about the virulence of the bacterium and what genes are up- or down-regulated during this process. 
 
 
-***
-
 ### **Analyses and workflow**
 
 The main steps of the analysis are presented in the flowchart below:
 ![image](https://user-images.githubusercontent.com/98013379/160411174-ad96ab88-1e9f-4a25-8154-c72d5d801a3f.png)
 
-
+1. Read quality control and genome assembly
+\t Software: Canu
 
 ● What type of analyses will you perform in order to answer these questions? And in
 which order? Which softwares will you use? Are there any time bottlenecks? If so,
