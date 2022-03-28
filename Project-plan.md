@@ -107,6 +107,9 @@ Deadlines/Milestones:
 when you should have finished certain analyses? When do you need to have finished
 running all the softwares so you can start to analyze the data?
 
+
+### Data management and storage
+
 ● What types of data will you be handling? How much space do you need in order to
 store the data? (You might not know that in advance, but pay attention to this as you
 work and manage your available space!)
