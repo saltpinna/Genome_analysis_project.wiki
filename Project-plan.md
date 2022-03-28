@@ -8,8 +8,26 @@ This project aims to examine how the bacterium E. faecium can survive in human s
 The main steps of the analysis are presented in the flowchart below:
 ![image](https://user-images.githubusercontent.com/98013379/160411174-ad96ab88-1e9f-4a25-8154-c72d5d801a3f.png)
 
-1. Read quality control and genome assembly
-\t Software: Canu
+1. Read quality control and genome assembly: The long reads from the PacBio sequencing are assembled
+   Software: Canu
+   Input data: PacBio FASTQ files
+   Output data: Assembly
+   Estimated time: 
+
+2. Assembly quality evaluation
+   Software: Quast
+   Input data: Assembly
+   Output data: Summary report with quality score for the genome assembly
+   Estimated time: 
+
+3. Structural and functional annotation: We get information about the structure and function of different parts of the genome by annotation
+   Software: Prokka
+   Input data: Assembly
+   Output data: Structural and functional information
+   Estimated time: 
+
+4. 
+
 
 ● What type of analyses will you perform in order to answer these questions? And in
 which order? Which softwares will you use? Are there any time bottlenecks? If so,
