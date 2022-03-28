@@ -54,7 +54,7 @@ The main steps of the analysis are presented in the flowchart below:
 
 5. **Differential Expression Analysis**: 
 
-   **A**: Mapping of RNA sequence data to the assembled genome
+   **A**: **_Mapping of RNA sequence data to the assembled genome_**
 
    Software: BWA
 
@@ -65,7 +65,7 @@ The main steps of the analysis are presented in the flowchart below:
    Estimated time: 
 
 
-   **B**: Analysis of up- and down regulated proteins by measuring gene expression
+   **B**: **_Analysis of up- and down regulated proteins by measuring gene expression_**
 
    Software: Htseq
 
@@ -76,7 +76,7 @@ The main steps of the analysis are presented in the flowchart below:
    Estimated time: 
 
 
-   **C**: Comparison of fold change and plotting of result
+   **C**: **_Comparison of fold change and plotting of result_**
 
    Software: Deseq2
 
