@@ -88,6 +88,28 @@ The main steps of the analysis are presented in the flowchart below:
 
    Estimated time: Variable
 
+6. **_Short reads preprocessing:_** trimming + quality check
+
+**A**: Quality check (before and after trimming)
+
+Software: FastQC
+
+Input data: Illumina reads (before and after trimming)
+
+Output data: Quality score
+
+Estimated time: 15 min
+
+
+**B**: Trimming
+
+Software: Trimmomatic
+
+Input data: Illumina reads
+
+Output data: Trimmed Illumina reads
+
+Estimated time: 50 min
 
 
 If time allows, additional analyses will be performed:
@@ -112,9 +134,10 @@ All analyses should be finished running by 11/5, so that there is enough time to
 
 ### Data management and storage
 
-● What types of data will you be handling? How much space do you need in order to
-store the data? (You might not know that in advance, but pay attention to this as you
-work and manage your available space!)
+In this project, I will handle DNA and RNA sequence data which might need a lot of storage. 
 
-● How will you organize your data? (see “Project Org
-anization”)
+The data will organized separately from the scripts and analyses results. The project will follow a file structure similar to the image below:
+![image](https://user-images.githubusercontent.com/98013379/160572402-6ce96c68-816e-44a6-8713-83eca401c29a.png)
+
+Where Data contains all data files, Scripts contains all scripts files, Results contain all result files from anlyses, Intermediate contains output files form different analysis steps and Scratch contains temporary files that can be safely deleted or lost. 
+
