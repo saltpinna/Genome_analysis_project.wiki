@@ -7,7 +7,7 @@ This project aims to examine how the bacterium E. faecium can survive in human s
 
 The main steps of the analysis are presented in the flowchart below:
 
-![image](https://user-images.githubusercontent.com/98013379/160544027-c13ed931-03ea-4cef-b0f0-092d7ff056c0.png)
+![image](https://user-images.githubusercontent.com/98013379/160574823-e4ded987-d226-4896-bc96-9ebc781d9cbf.png)
 
 
 1. **_Read quality control and genome assembly_**: The long reads from the PacBio sequencing are assembled
