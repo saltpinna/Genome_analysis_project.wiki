@@ -97,16 +97,17 @@ If time allows, additional analyses will be performed:
 
 ### Time Frame
 
-Deadlines/Milestones:
-
-19/4: Genome assembly finished
-
-11/5: RNA mapping finished
+Checkpoints:
 
 
-● What is the time frame for your project? Can you define some time checkpoints for
-when you should have finished certain analyses? When do you need to have finished
-running all the softwares so you can start to analyze the data?
+19/4: Genome assembly & genome annotation finished
+
+27/4: Comparative genomics finished (Synteny)
+
+11/5: Differential expression analysis finished (RNA mapping + fold change comparison + plots)
+
+
+All analyses should be finished running by 11/5, so that there is enough time to analyze the results and prepare for the final presentation. 
 
 
 ### Data management and storage
