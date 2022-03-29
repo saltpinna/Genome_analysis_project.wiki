@@ -21,6 +21,7 @@ The main steps of the analysis are presented in the flowchart below:
    Estimated time: 4,5 h
 
 
+
 2. **_Assembly quality evaluation_**
 
    Software: Quast
@@ -30,6 +31,7 @@ The main steps of the analysis are presented in the flowchart below:
    Output data: Summary report with quality score for the genome assembly
 
    Estimated time: 15 min
+
 
 
 3. **_Structural and functional annotation_**: We get information about the structure and function of different parts of the genome by annotation
@@ -43,6 +45,7 @@ The main steps of the analysis are presented in the flowchart below:
    Estimated time: 5 min
 
 
+
 4. **_Synteny comparison_**: The assembled genome is compared to a closely related reference genome to evaluate the quality of the assembly
 
    Software: Nucleotide BLAST
@@ -52,6 +55,7 @@ The main steps of the analysis are presented in the flowchart below:
    Output data: Alignment score
 
    Estimated time: 15 min
+
 
 
 5. **_Differential Expression Analysis_**: 
@@ -87,6 +91,8 @@ The main steps of the analysis are presented in the flowchart below:
    Output data: Plot
 
    Estimated time: Variable
+
+
 
 6. **_Short reads preprocessing:_** trimming + quality check
 
