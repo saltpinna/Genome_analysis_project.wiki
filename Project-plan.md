@@ -96,7 +96,7 @@ The main steps of the analysis are presented in the flowchart below:
 
 6. **_Short reads preprocessing:_** trimming + quality check
 
-   **A**: Quality check (before and after trimming)
+   **A**: **Quality check (before and after trimming)**
 
    Software: FastQC
 
@@ -107,7 +107,7 @@ The main steps of the analysis are presented in the flowchart below:
    Estimated time: 15 min
 
 
-   **B**: Trimming
+   **B**: **Trimming**
 
    Software: Trimmomatic
 
