@@ -1,0 +1,1 @@
+Synteny comparison was done using BLASTN
