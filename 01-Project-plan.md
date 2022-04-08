@@ -75,9 +75,9 @@ The main steps of the analysis are presented in the flowchart below:
 
    Software: Htseq
 
-   Input data: Alignment file
+   Input data: Alignment file + RNA files
 
-   Output data: Information on what genes are down- and up regulated
+   Output data: Count results of counted mapped reads to your genome
 
    Estimated time: 2-7 h
 
@@ -86,7 +86,18 @@ The main steps of the analysis are presented in the flowchart below:
 
    Software: Deseq2
 
-   Input data: Information on what genes are down- and up regulated
+   Input data: Count results of counted mapped reads
+
+   Output data: Differential expression of up- and down regulated genes in the genome
+
+   Estimated time: Variable
+
+
+   **D**: **Plotting the differential expression results**
+
+   Software: Deseq2
+
+   Input data: Differential expression of up- and down regulated genes in the genome
 
    Output data: Plot
 
