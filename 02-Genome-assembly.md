@@ -2,7 +2,7 @@ Canu was used to perform the Genome assembly using the long reads from PacBio. T
 
 The assembly resulted in 9 contigs, 0 bubbles and 36 unassembled sequences. The longest contig was 2775620 nt which correspons well to the chromsome size found in the article (2.765 million nt), which speaks for this being the chromosome of the bacteria. Shorter contigs are likely to correspond to plasmids in the bacteria. 
 
-**Questions**
+##Questions
 
 **What information can you get from the plots and reports given by the assembler (if you get any)?**
 
