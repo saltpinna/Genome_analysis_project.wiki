@@ -19,10 +19,12 @@ Because of the decrease in Phred scores towards the ends of the sequence reads, 
 ## FastQC results after trimming
 
 **Forward sequence:**
-![image](https://user-images.githubusercontent.com/98013379/162984350-ae5bbf8c-b2c8-46a6-ad03-d3e6a297150f.png)
+![image](https://user-images.githubusercontent.com/98013379/163608013-f30a6dba-57b7-406b-9d2a-66ee61294dfa.png)
 
-The forward reads do not show the same decrease in quality towards the ends of the reads as before trimming, and the Phred scores are more centered around 36 which was used as a threshold in the script. 
+The forward reads show higher Phred scores (around 38 for most positions), varying between 36 and 38 after trimming.
 
 
 **Reverse seqeunce:**
-insert image
+![image](https://user-images.githubusercontent.com/98013379/163608056-076ce991-2fe0-4783-848f-6613ac3005ba.png)
+
+The reverse reads do not show the same decrease in quality towards the ends of the reads as before trimming, and the Phred scores are more centered around 36 which was used as a threshold in the script. 
