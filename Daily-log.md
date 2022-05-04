@@ -15,3 +15,6 @@ Today I started the project. I created a script for the genome assembly in Canu 
 
 ### 22-04-05 
 Today, I performed a quality evaluation of the Genome assembly using Quast. I also did a funcitonal annotation using Prokka. 
+
+### 22-05-03
+Started working on the scripts for BWA alignment and htseq read counting. To save disk space, the BWA alignment and RNA read counting with htseq were piped together in one script (one for BW and one for serum) to avoid creating large output files on the small project disk space. Also started working on the Spades script for Genome assembly using Illumina + nanopore reads in Spades. Did not get this to work yet, but working on it. The resulting slurm-file was completely empty so I do not know what went wrong.  
