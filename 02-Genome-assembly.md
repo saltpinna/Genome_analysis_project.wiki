@@ -1,18 +1,28 @@
 Canu was used to perform the Genome assembly using the long reads from PacBio. The script used for this can be found under code/scripts and is called Canu_script.sh. The prefix of the result files was set to "genome_assembly_canu" and the output directory was defined, as well as an approximate length of the genome. The sequencing technique used was set to PacBio and lastly, the path to the directory containing the raw read files was stated. 
 
-The assembly resulted in 9 contigs, 0 bubbles and 36 unassembled sequences. The longest contig was 2775620 nt which correspons well to the chromsome size found in the article (2.765 million nt), which speaks for this being the chromosome of the bacteria. Shorter contigs are likely to correspond to plasmids in the bacteria. 
+The assembly resulted in 9 contigs, 0 bubbles and 36 unassembled sequences. The longest contig was 2775620 nt which corresponds quite well to the chromsome size found in the article (2.765 million nt), which speaks for this being the chromosome of the bacteria. Shorter contigs are likely to correspond to plasmids in the bacteria. 
 
 ## Questions
 
 **What information can you get from the plots and reports given by the assembler (if you get any)?**
 
+The report file gives information on the distribution of read lengths, k-mers in raw and corrected reads as well as information on contigs and read overlaps. 
+
 **What intermediate steps generate informative output about the assembly?**
+
+One intermediate step is correction of the reads, which means that the reads are replaced with less noisy consensus sequences computed from overlapping reads (1). This generates valuable information about how many reads were corrected and how many reads are rescued and therefor do not contribute to the correction of the reads making up the longest contig. 
 
 **How many contigs do you expect? How many do you obtain?**
 
+In the article, they found one chromosome and six plasmids, corresponding to seven contigs. The result from the Canu assembly was 9 contigs. This indicates that the assembler failed to assemble all intact contigs and instead assembled some of them as separate contigs. This could be due to the 36 unassembled seqeunces found by the assembler. 
+
 **What is the difference between a ‘contig’ and a ‘unitig’?**
 
+A unitig is an assembled sequence without competing choices, indicating that it is most likely a correct assembly. A contig consists of multiple unitigs that together still form a contigous sequence but with slightly lower confidence (2).
+
 **What is the difference between a ‘contig’ and a ‘scaffold’?**
+
+A scaffold constist of multiple contigs than span a longer interval. Contigs have lower confidence and may have gaps in the seqeunce. 
 
 **What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small kmer? And a big k-mer?**
 
