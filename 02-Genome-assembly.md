@@ -26,6 +26,11 @@ A scaffold constist of multiple contigs than span a longer interval. Contigs hav
 
 **What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small kmer? And a big k-mer?**
 
+K-mers are contigous seqeunces of k bases that are used to find overlaps between sequence fragments to assemble longer seqeunces such as untigis and contigs. The size of k-mers used in different steps in the assembly influence the result in that a small k-mer might not be specific enough and find overlaps between reads that do not actually belong together. Too long k-mers might instead be too specific and result in that overlaps between reads, unitigs or contigs are missed. Long k-mers will better be able to handle repeat regions of the seqeunce though, since it is more likely to overlap the whole repeat sequence than a short k-mer is. 
+
 **Some assemblers can include a read-correction step before doing the assembly. What is this step doing?**
 
+Read correction means that the reads are replaced with less noisy consensus sequences based on overlapping reads, in order to increase the accuracy of the bases (1). 
+
 **How different do different assemblers perform for the same data?**
+
