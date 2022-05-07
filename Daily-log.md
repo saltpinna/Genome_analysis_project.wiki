@@ -18,3 +18,9 @@ Today, I performed a quality evaluation of the Genome assembly using Quast. I al
 
 ### 22-05-03
 Started working on the scripts for BWA alignment and htseq read counting. To save disk space, the BWA alignment and RNA read counting with htseq were piped together in one script (one for BW and one for serum) to avoid creating large output files on the small project disk space. Also started working on the Spades script for Genome assembly using Illumina + nanopore reads in Spades. Did not get this to work yet, but working on it. The resulting slurm-file was completely empty so I do not know what went wrong.  
+
+### 22-05-06
+Continued working with the scripts for BWA alignment as well as Spades. Got Spades to work and added the script + results to Github. 
+
+### 22-05-07
+Finished scripts for BWA alignment and uploaded them + results to Github. 
