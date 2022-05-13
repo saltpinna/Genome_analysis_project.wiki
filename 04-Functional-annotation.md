@@ -1,6 +1,6 @@
 The functional annotation was performed using Prokka. The script can be found under code/scripts and is called Prokka_script.sh. The annotation resulted in 3127 coding sequences, 18 rRNAs, 70 tRNAs and 1 tmRNA. 
 
-**Questions**
+## Questions
 
 **What types of features are detected by the software? Which ones are more reliable a priori?**
 
