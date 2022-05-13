@@ -34,3 +34,8 @@ Read correction means that the reads are replaced with less noisy consensus sequ
 
 **How different do different assemblers perform for the same data?**
 I have only performed assembly with Canu for the PacBio data, so I cannot compare the performance of different assemblers on the same data. I can, however, imagine that different assemblers use different algorithms and may therefor perform differently even when using the same input data. 
+
+
+References:
+1. https://canu.readthedocs.io/en/latest/index.html
+2. https://www.nbic.nl/uploads/media/PacBio_Hybrid_Assembly_Practical.pdf, Netherlands Bioinformatics Centre (2013) 
