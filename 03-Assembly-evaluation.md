@@ -5,7 +5,7 @@ Result from Quast report:
 ![image](https://user-images.githubusercontent.com/98013379/162444684-3d99df37-e312-4b2b-ba3b-d574d9a8177b.png)
 
 ## Mummer
-The script used to run Mummer for evaluation of the genome assembly and plot the results can be found under code/Mummerplot_script_assembly_eval.sh. This resulted in a mummerplot dot plot representing the alignment of the assembled genome to a reference genome. FORTSÄTT HÄR
+As an additional analysis step, Mummer was used to evaluate the assembly. The script used to run Mummer for evaluation of the genome assembly and plot the results can be found under code/Mummerplot_script_assembly_eval.sh. This resulted in a mummerplot dot plot representing the alignment of the assembled genome to a reference genome. FORTSÄTT HÄR
 
 Result from Mummerplot:
 ![ref_genome_assembly_subplots](https://user-images.githubusercontent.com/98013379/163130737-d6e55a25-daf3-4568-80d4-e04e2f3c5820.png)
