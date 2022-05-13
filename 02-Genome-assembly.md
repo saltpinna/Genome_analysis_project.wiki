@@ -35,6 +35,9 @@ Read correction means that the reads are replaced with less noisy consensus sequ
 **How different do different assemblers perform for the same data?**
 I have only performed assembly with Canu for the PacBio data, so I cannot compare the performance of different assemblers on the same data. I can, however, imagine that different assemblers use different algorithms and may therefor perform differently even when using the same input data. 
 
+**Can you see any other letter apart from AGTC in your assembly? If so, what are those?**
+I do not find any other letter in my assembly, but I can imagine it would be possible to see the letter N for bases that couldn't be identified during seqeuncing.
+
 
 References:
 1. https://canu.readthedocs.io/en/latest/index.html
