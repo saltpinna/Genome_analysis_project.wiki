@@ -30,8 +30,12 @@ The forward reads show higher Phred scores (around 38 for most positions), varyi
 The reverse reads do not show the same decrease in quality towards the ends of the reads as before trimming, and the Phred scores are more centered around 36 which was used as a threshold in the script. 
 
 
-## Questions on Trimmomatic
-- How many reads have been discarded after trimming?
-- How can this affect your future analyses and results?
-- How is the quality of your data after trimming?
-- What do the LEADING, TRAILING and SLIDINGWINDOW options do?
+## Questions
+
+**How many reads have been discarded after trimming?**
+
+**How can this affect your future analyses and results?**
+
+**How is the quality of your data after trimming?**
+
+**What do the LEADING, TRAILING and SLIDINGWINDOW options do?**
