@@ -33,4 +33,4 @@ K-mers are contigous seqeunces of k bases that are used to find overlaps between
 Read correction means that the reads are replaced with less noisy consensus sequences based on overlapping reads, in order to increase the accuracy of the bases (1). 
 
 **How different do different assemblers perform for the same data?**
-
+I have only performed assembly with Canu for the PacBio data, so I cannot compare the performance of different assemblers on the same data. I can, however, imagine that different assemblers use different algorithms and may therefor perform differently even when using the same input data. 
