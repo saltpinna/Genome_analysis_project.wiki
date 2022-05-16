@@ -1,4 +1,4 @@
-Mapping was done using the BWA alignment tool. The scripts used for this (in BH and serum samples) can be found under code/BWA_BH.sh and code/BWA_Serum.sh. These scripts result in bam-files which are then the input for htseq read counting.
+Mapping was done using the BWA alignment tool. The scripts used for this (in BH and serum samples) can be found under code/scripts/BWA_BH.sh and code/scripts/BWA_Serum.sh. These scripts result in bam-files which are then the input for htseq read counting.
 
 ## Questions
 **What percentage of your reads map back to your contigs? Why do you think that is?**
