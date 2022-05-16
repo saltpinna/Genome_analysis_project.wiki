@@ -23,16 +23,24 @@ The percentages of genes that do not map to genes were 00,64%, 00,60%, 00,61% fo
 
 **What do you interpret from your read coverage differences across the genome?**
 
-When plotting the read coverage across the genome, we get this plot:
+The read coverage varies quite a lot across the genome. This is because different genes are expressed in different amount depending on the needs of the cell at that moment. Some sequence regions are not expressed at all since they are not genes which will also lead to less coverage in those areas. 
 
 
 **Do you see big differences between replicates?**
+
+The percentage values between the different replicates (see above) are very similar which indicates that they are quite similar. 
 
 
 # Samtools questions
 **What is the structure of a SAM file, and how does it relate to a BAM file?**
 
+A SAM-file consists of a header and a section which contains information about the alignment. The BAM-file is a binary representation of a SAM-file, which is smaller and more compressed.
+
+
 **What is the structure of vcf and bcf files?**
+
+The variant callformat (cvf) is used for storing gene sequence variations. bcf is the binary version of vcf-files. 
+
 
 **How many SNPs and INDELs do you get?**
 
