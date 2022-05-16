@@ -10,5 +10,6 @@ The genome fraction and NGA50 are lower than the assembly produced by Canu and t
 Quality evaluation using Mummer resulting Mummerplot:
 
 <img src="https://user-images.githubusercontent.com/98013379/167867688-d78f0d72-05c2-4010-acac-0f667a897f51.png" width="600"/>
+
 The Mummerplot also speaks for that this assembly is not as good as the one produced by Canu. There are only short regions that for lines and most of them have inclination -1 which indicated inverted sequences. 
 
