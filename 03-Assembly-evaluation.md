@@ -9,7 +9,7 @@ As an additional analysis step, Mummer was used to evaluate the assembly. The sc
 
 Result from Mummerplot:
 
-< img src="https://user-images.githubusercontent.com/98013379/163130737-d6e55a25-daf3-4568-80d4-e04e2f3c5820.png" width="600"/>
+<img src="https://user-images.githubusercontent.com/98013379/163130737-d6e55a25-daf3-4568-80d4-e04e2f3c5820.png" width="600"/>
 
 
 ## Questions
