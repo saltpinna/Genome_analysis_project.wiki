@@ -13,12 +13,12 @@ mRNA can be difficult to map correctly to genes in the chromosome for mayn reaso
 
 **What percentage of reads map to genes?**
 
-This was calculated by running samtools stat on the resulting bam-files from the read mapping to find the number of reads. I then checked the number of reads that did not align to any seqeunce in the genome in the result files from htseq and the percentage of reads that map to genes was calculated based on this. The percentages were 99,36%, 99,40%, 99.39% for the BH samples and 99,25%, 99,32%, 99,27% for the Serum samples.
+This was calculated by running samtools stat on the resulting bam-files from the read mapping to find the number of reads. I then checked the number of reads that did not align to any seqeunce in the genome in the result files from htseq and the percentage of reads that map to genes was calculated based on this. The percentages were 96,36%, 96,44%, 96,19% for the BH samples and 84,24%, 85,02%, 85,32% for the Serum samples.
 
 
 **How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?**
 
-The percentages of genes that do not map to genes were 00,64%, 00,60%, 00,61% for the BH samples and 00,75%, 00,69%, 00,73% for the Serum samples. Reads that do not map to genes might be because the genome is incorrectly assembled in those regions or because the RNA does not encode a protein coding seqeunce, but some other type of RNA. For example, it might be structural or regulatory RNA elements and not mRNAs. However, most reads did map to genes. 
+The percentages of genes that do not map to genes were 3,64%, 3,56%, 3,81% for the BH samples and 15,76%, 14,98%, 14,68% for the Serum samples. Reads that do not map to genes might be because the genome is incorrectly assembled in those regions or because the RNA does not encode a protein coding seqeunce, but some other type of RNA. For example, it might be structural or regulatory RNA elements and not mRNAs.  
 
 
 **What do you interpret from your read coverage differences across the genome?**
