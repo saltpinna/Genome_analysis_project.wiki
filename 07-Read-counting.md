@@ -1,5 +1,5 @@
 Read counting was done using htseq. The scripts used can be found under code/scripts/htseq_count_BH.sh and code/scripts/htseq_count_serum.sh. The results were then plotted together using the script under code/scripts/Plot_htseq.r. The resulting plot is presented below. 
-![image width="300"](https://user-images.githubusercontent.com/98013379/168558629-6f5f9bee-8610-4d9d-aaca-7b8f41d58738.png)
+![image](https://user-images.githubusercontent.com/98013379/168558629-6f5f9bee-8610-4d9d-aaca-7b8f41d58738.png)
 
 
 ## Questions
