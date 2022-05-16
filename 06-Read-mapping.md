@@ -31,7 +31,7 @@ The read coverage varies quite a lot across the genome. This is because differen
 The percentage values between the different replicates (see above) are very similar which indicates that they are quite similar. 
 
 
-# Samtools questions
+## Samtools questions
 **What is the structure of a SAM file, and how does it relate to a BAM file?**
 
 A SAM-file consists of a header and a section which contains information about the alignment. The BAM-file is a binary representation of a SAM-file, which is smaller and more compressed.
