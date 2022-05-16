@@ -13,3 +13,4 @@ Quality evaluation using Mummer resulting Mummerplot:
 
 The Mummerplot also speaks for that this assembly is not as good as the one produced by Canu. There are only short regions that for lines and most of them have inclination -1 which indicated inverted sequences. 
 
+So, on a whole this assembly is not as good as the one produced by Canu. The reason for this could be the algorithms used in Spades or the quality of the reads put into the assembler. But since we do use both short Illumina reads and long Nanopore reads, I expected this assembly to be better than the one from Canu since we can achieve both high coverage and span gaps. So, most likely the bad quality of the Spades assembly is due to bad quality of the input reads. 
