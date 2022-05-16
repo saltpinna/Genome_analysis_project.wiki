@@ -19,7 +19,7 @@ It is more difficult because eukaryotic genomes have introns and exons which lea
 
 **How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?**
 
-1359 genes were annotated as 'hypotheticl protein'. This was found by running the command [grep 'hypothetical protein' annotation.faa | wc -l]. This is because the software was not able to find any related proteins in the database. To tackle this problem, it would be best to improve the assembly inserted to Prokka in the first place. This would close any gaps in the seqeunce and give a better assembly, which would probably result in better annotation.
+1359 genes were annotated as 'hypothetical protein'. This was found by running the command [grep 'hypothetical protein' annotation.faa | wc -l]. This is because the software was not able to find any related proteins in the database. To tackle this problem, it would be best to improve the assembly inserted to Prokka in the first place. This would close any gaps in the seqeunce and give a better assembly, which would probably result in better annotation.
 
 
 **How can you evaluate the quality of the obtained functional annotation?**
