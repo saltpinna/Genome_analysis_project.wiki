@@ -1,5 +1,5 @@
 Synteny comparison was done using BLASTN. The script used for this can be found under code/scripts/Blasnt_synteny_comparison.sh. The result from the synteny comparison was plotted in ACT which resulted in the plot below:
-![image](https://user-images.githubusercontent.com/98013379/167872904-377bdfcb-64a1-41ac-93c7-9624c016f888.png)
+<img src="https://user-images.githubusercontent.com/98013379/167872904-377bdfcb-64a1-41ac-93c7-9624c016f888.png" width="500"/>
 
 Red lines correspond to the same sequence between the assemlby and the reference genome, and blue lines correspond to inversions. We can see big red blocks in the middle of the assembly which indicates that our assembly matches the reference genome quite well in those regions. There are still some lines that do not align perfectly and som inversions in these seqeunces as well, but the blocks are definitely clear. In the beggining and end of the assembly we can see large large blur blocks that cross over each other, which indicates inverted seqeunces. So, we have assembled the correct seqeunce, only inverted. This pattern of consensus between the asssembly and the reference in the middle of the genome and inversion towards the ends is the same pattern that was found in the Mummerplot in the assembly evaluation.
 
