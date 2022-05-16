@@ -53,4 +53,4 @@ After trimming, the lowest phred score of the reads is 36 which means that most 
 
 **What do the LEADING, TRAILING and SLIDINGWINDOW options do?**
 
-LEADING trims the reads in the beginning of the reads, by specifying what phred quality score a base has to have in order to be kept in that read. TAILING does the same thing, but at the end on the read. SLIDINGWINDOW slides across the whole sequence read using a window of a specified size, calculating the average score of the bases in the window and removing them if they are below a specififed threshold. 
+LEADING trims the reads in the beginning of the reads, by specifying what phred quality score a base has to have in order to be kept in that read. TAILING does the same thing, but at the end on the read. SLIDINGWINDOW slides across the whole sequence read using a window of a specified size, calculating the average score of the bases in the window and removing them if they are below a specified threshold. 
