@@ -5,7 +5,7 @@ Result from Quast report:
 ![image](https://user-images.githubusercontent.com/98013379/162444684-3d99df37-e312-4b2b-ba3b-d574d9a8177b.png)
 
 ## Mummer
-As an additional analysis step, Mummer was used to evaluate the assembly. The script used to run Mummer for evaluation of the genome assembly and plot the results can be found under code/Mummerplot_script_assembly_eval.sh. This resulted in a mummerplot dot plot representing the alignment of the assembled genome to a reference genome. FORTSÄTT HÄR
+As an additional analysis step, Mummer was used to evaluate the assembly. The script used to run Mummer for evaluation of the genome assembly and plot the results can be found under code/Mummerplot_script_assembly_eval.sh. This resulted in a mummerplot dot plot representing the alignment of the assembled genome to a reference genome. The red dots in the Mummerplot represent matches on the forward strand while blue dots represent matches on the reverse strand. We can see a clear red line of dots with inclination 1 in the middle of the plot. This means that the assembly matches the reference genome quite well on the forward strand in this region. We can also see blue lines of dots in the beginning and end of the assembly which indicates inversions of that sequence. These lines are a sign of a good assembly. We do still have a lot of dots that do not fall on a line which indicate differences between our assembly and the reference genome. 
 
 Result from Mummerplot:
 ![ref_genome_assembly_subplots](https://user-images.githubusercontent.com/98013379/163130737-d6e55a25-daf3-4568-80d4-e04e2f3c5820.png)
