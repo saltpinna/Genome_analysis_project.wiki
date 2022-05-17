@@ -1,4 +1,4 @@
-Differential expression analysis was performed using Deseq in R and the script used for this can be found under code/Deseq2_script.r. This resulted in a... file. A python script was then used to extract the 10 most down- and up regulated genes as well as their gene name and annotation from the annotation file. This script can be found under code/finding_min_max_regulated.py, and the result is a csv file containing the following table listing the most down- and up regulated genes in Serum compared to BH. 
+Differential expression analysis was performed using Deseq in R and the script used for this can be found under code/Deseq2_script.r. A python script was then used to extract the 10 most down- and up regulated genes as well as their gene name and annotation from the annotation file. This script can be found under code/finding_min_max_regulated.py, and the result is a csv file containing the following table listing the most down- and up regulated genes in Serum compared to BH. 
 
 <img src="https://user-images.githubusercontent.com/98013379/168564653-561841d1-1a57-40f2-b93b-56db9f3dcf15.png" width="900"/>
 
