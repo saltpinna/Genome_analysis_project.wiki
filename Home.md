@@ -1,2 +1,0 @@
-The paper for this project is _"RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum" (paper 1)
-
