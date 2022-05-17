@@ -16,7 +16,7 @@ Looking at the plot in the previous section on read counting, it is clear that t
 
 **What effect and implications has the p-value selection in the expression results?**
 
-The p-value is a measure of how likely it would be to obtain teh observed result by chance. A high p-value means that there is a higher likelihood that we would see the same result by chance. A lower p-value means that it is very unlikely that we would observe the same result just by chance, meaning that we have statistic significance in our results. So, decreasing the p-value in the differential expression analysis means that we would get fewer hits, since fewer of them would be deemed statistically significant. 
+The p-value is a measure of how likely it would be to obtain the observed result by chance. A high p-value means that there is a higher likelihood that we would see the same result by chance. A lower p-value means that it is very unlikely that we would observe the same result just by chance, meaning that we have statistic significance in our results. So, decreasing the p-value in the differential expression analysis means that we would get fewer hits, since fewer of them would be deemed statistically significant. 
 
 
 **What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant?**
